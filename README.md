@@ -4,6 +4,8 @@ Create interactive full-screen HTML presentations. Zero dependencies. Keyboard/t
 
 Describe your talk, and Claude builds a complete, self-contained HTML file you can present from any browser.
 
+**[See the live demo](https://keithteo.ai/skills/presentation-slides-demo/)** — an interactive 10-slide showcase of what this skill produces.
+
 ## Features
 
 - Viewport-locked slides (100dvh) with scroll-snap
