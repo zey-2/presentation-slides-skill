@@ -1,0 +1,109 @@
+{
+  "skill_name": "presentation-slides",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "sql-training-workshop",
+      "prompt": "I'm teaching a workshop on SQL joins for junior developers next week. Can you create a presentation that covers INNER, LEFT, RIGHT, and FULL OUTER joins with examples? I'd like it to feel engaging, not like a boring lecture.",
+      "expected_output": "An interactive training presentation (HTML file) using Brutalist Bold or Warm Signal preset. Covers all 4 SQL join types with visual diagrams, real code examples, and animated reveals. Content slides respect density limits. Navigation via keyboard, wheel, and touch. Progress bar and nav dots present.",
+      "files": [],
+      "assertions": [
+        { "id": "file-exists-and-substantial", "text": "HTML file exists and is at least 8KB (training content requires depth)" },
+        { "id": "all-four-join-types", "text": "All 4 SQL join types are covered: INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN" },
+        { "id": "visual-diagrams", "text": "Includes visual diagrams or illustrations for joins (Venn diagrams, table visualizations, or similar)" },
+        { "id": "code-examples", "text": "Includes SQL code examples showing actual JOIN syntax" },
+        { "id": "navigation-functional", "text": "Presentation has keyboard navigation (ArrowRight/ArrowLeft or Space) and wheel/touch support" },
+        { "id": "has-reveals", "text": "Slides use reveal animations (.reveal classes with .visible transitions)" },
+        { "id": "no-emojis", "text": "No emoji characters used as icons or bullet markers" },
+        { "id": "progress-bar-and-dots", "text": "Progress bar and nav dots are present in the HTML/CSS" },
+        { "id": "no-ai-slop-colors", "text": "Does NOT use #6366f1 (generic indigo) or purple-on-white gradient as primary scheme" }
+      ]
+    },
+    {
+      "id": 2,
+      "eval_name": "climate-tech-investor-pitch",
+      "prompt": "I need to pitch my climate tech startup to investors. We've raised $500K seed, have 3 paying enterprise customers, and our technology reduces industrial CO2 emissions by 40%. The pitch should feel premium and credible — this is a serious investor audience.",
+      "expected_output": "A polished investor pitch deck (HTML file) using Editorial Gravity or Dark Botanical preset. Covers problem, solution, traction, team, and ask. Premium visual design with serif headlines, staggered word reveals, and counter animations for the metrics ($500K, 3 customers, 40% CO2). Content density respects the per-slide limits.",
+      "files": [],
+      "assertions": [
+        { "id": "file-exists-and-substantial", "text": "HTML file exists and is at least 5KB" },
+        { "id": "pitch-sections-present", "text": "Presentation covers: problem, solution, traction/customers, and either team or ask/funding" },
+        { "id": "specific-data-points", "text": "Specific data points present: $500K seed, 3 paying customers/enterprise, 40% CO2 reduction" },
+        { "id": "premium-preset-used", "text": "Uses Editorial Gravity or Dark Botanical preset — dark/cream background, serif display font, restrained accent colour" },
+        { "id": "counter-animations", "text": "Stat numbers use counter animation (data-target attribute or JS counter-up pattern)" },
+        { "id": "clamp-typography", "text": "CSS :root uses clamp() for typography values (--title-size, --subtitle-size, etc.)" },
+        { "id": "scroll-snap", "text": "CSS scroll-snap-type is set on html element" },
+        { "id": "no-emojis", "text": "No emoji characters used" },
+        { "id": "prefers-reduced-motion", "text": "Includes @media (prefers-reduced-motion: reduce) CSS rule" }
+      ]
+    },
+    {
+      "id": 3,
+      "eval_name": "api-design-dev-talk",
+      "prompt": "I'm giving a 20-minute dev talk at a conference about RESTful API design best practices. Cover: resource naming, HTTP methods, status codes, pagination, versioning, and error handling. The audience is experienced developers so keep it technical. Make it feel like a tech talk, not a corporate deck.",
+      "expected_output": "A technical presentation (HTML file) using Neon Studio or Brutalist Bold preset. Covers all 6 topics: resource naming, HTTP methods, status codes, pagination, versioning, error handling. Code blocks with syntax highlighting. Technical, high-energy aesthetic — dark background or neobrutal styling. Content density within limits per slide.",
+      "files": [],
+      "assertions": [
+        { "id": "file-exists-and-substantial", "text": "HTML file exists and is at least 6KB" },
+        { "id": "all-six-topics", "text": "All 6 topics covered: resource naming, HTTP methods, status codes, pagination, versioning, error handling" },
+        { "id": "code-blocks", "text": "Contains <pre><code> blocks or equivalent code display sections" },
+        { "id": "tech-preset-used", "text": "Uses Neon Studio (dark with neon accent) or Brutalist Bold (hard shadows, bold borders) preset" },
+        { "id": "slide-javascript-controller", "text": "JavaScript includes SlidePresentation class or equivalent with keyboard nav and intersection observer" },
+        { "id": "viewport-locked-slides", "text": "Slides use height: 100vh or 100dvh with scroll-snap-align: start" },
+        { "id": "no-emojis", "text": "No emoji characters used" },
+        { "id": "no-ai-slop-fonts", "text": "Display/headline font is NOT Inter, Roboto, or Arial" }
+      ]
+    },
+    {
+      "id": 4,
+      "eval_name": "brand-kit-quarterly-review",
+      "prompt": "I need a presentation for our company all-hands covering Q2 results. Our brand colors are: primary #1A1A2E, accent #E94560, surface #16213E, text #EAEAEA. Font is Montserrat for headings, Open Sans for body. Results: revenue up 28% YoY, launched 3 new product features, grew team from 42 to 61 people. Q3 priorities: expand into EU market, launch mobile app, hire 15 engineers.",
+      "expected_output": "A slide deck (HTML file) using the user's brand kit colors and fonts — NOT a preset. CSS :root block should use the provided hex values (#1A1A2E, #E94560, #16213E, #EAEAEA) and load Montserrat + Open Sans from Google Fonts. Content covers Q2 results with stat counters and Q3 priorities as a feature grid or list. All navigation methods present.",
+      "files": [],
+      "assertions": [
+        { "id": "file-exists-and-substantial", "text": "HTML file exists and is at least 5KB" },
+        { "id": "brand-colors-applied", "text": "CSS :root contains user's hex values: #1A1A2E, #E94560, #16213E, #EAEAEA" },
+        { "id": "brand-fonts-applied", "text": "Montserrat and Open Sans are loaded via @import or <link>, and used in CSS" },
+        { "id": "q2-metrics-present", "text": "Key Q2 metrics present: 28% revenue growth, 3 product features, team growth 42 to 61" },
+        { "id": "q3-priorities-present", "text": "Q3 priorities covered: EU expansion, mobile app, hiring 15 engineers" },
+        { "id": "slide-density-respected", "text": "No slide exceeds content density limits (e.g., content slides have max 1 headline + 4-6 bullets or 2 short paragraphs)" },
+        { "id": "navigation-complete", "text": "Keyboard, touch, wheel navigation all implemented; fullscreen toggle on F key" },
+        { "id": "accessibility", "text": "Semantic HTML (section, nav, h1-h2), aria-label on nav dots" }
+      ]
+    },
+    {
+      "id": 5,
+      "eval_name": "data-dashboard-analytics",
+      "prompt": "Create a presentation about our product analytics dashboard redesign. Show before/after comparisons, key metrics (DAU grew from 12K to 45K, session duration +35%, user complaints down 60%), and the design principles we followed. Keep it clean and data-focused — this is for a design conference.",
+      "expected_output": "A data-focused presentation (HTML file) using Swiss Grid preset. Clean, minimal, precise aesthetic with visible grid structure. Includes before/after comparison slides, stat numbers with counter animations, and design principle cards. Red accent used sparingly. Asymmetric layouts, strong typographic hierarchy. Minimal motion — fast, precise transitions only.",
+      "files": [],
+      "assertions": [
+        { "id": "file-exists-and-substantial", "text": "HTML file exists and is at least 5KB" },
+        { "id": "swiss-grid-preset", "text": "Uses Swiss Grid preset: white background, red accent (#ff3300), Archivo + Nunito fonts, visible grid lines" },
+        { "id": "key-metrics", "text": "Metrics present: 12K to 45K DAU, 35% session duration, 60% complaint reduction" },
+        { "id": "comparison-slides", "text": "Has before/after comparison sections (2-column or similar layout)" },
+        { "id": "design-principles", "text": "Design principles are presented as cards, list, or structured content" },
+        { "id": "minimal-motion", "text": "Animations are fast and precise (300ms max, ease-out only — no spring physics)" },
+        { "id": "no-emojis", "text": "No emoji characters used" },
+        { "id": "fullscreen-toggle", "text": "F key toggles fullscreen mode" }
+      ]
+    },
+    {
+      "id": 6,
+      "eval_name": "executive-keynote-ai-future",
+      "prompt": "I'm delivering a keynote at an executive summit about how AI will transform business operations over the next 5 years. The audience is C-suite executives and board members. The tone should be authoritative, visionary, and credible — not hype-y. Cover: current state of AI adoption, 3 transformation areas (decision-making, automation, customer experience), risks and governance, and a call to action.",
+      "expected_output": "A premium keynote presentation (HTML file) using Dark Botanical or Editorial Gravity preset. Dark, elegant aesthetic with serif typography. Covers all required sections with lean-to-medium content density (labels and short phrases, not prose paragraphs). Atmospheric background effects (gradient blobs, soft circles). Staggered word reveals for headings. Counter animations for any stats. No illustrations — only abstract CSS shapes.",
+      "files": [],
+      "assertions": [
+        { "id": "file-exists-and-substantial", "text": "HTML file exists and is at least 6KB" },
+        { "id": "all-sections-present", "text": "All sections covered: current AI adoption state, decision-making, automation, customer experience, risks/governance, call to action" },
+        { "id": "premium-preset-dark", "text": "Uses Dark Botanical (dark bg #0f0f0f, Cormorant serif) or Editorial Gravity (cream/dark bg, Fraunces serif)" },
+        { "id": "lean-density", "text": "Slides use labels and short phrases as primary content — not full prose paragraphs" },
+        { "id": "abstract-bg-only", "text": "Background effects are CSS-only (gradients, blobs, shapes) — no illustrations or images" },
+        { "id": "staggered-headings", "text": "Title/section headings use reveal-word with per-word span stagger animation" },
+        { "id": "no-emojis", "text": "No emoji characters used" },
+        { "id": "nav-dots-active", "text": "Nav dots have active state styling (scale, color change, or opacity change)" }
+      ]
+    }
+  ]
+}
